@@ -1,2 +1,57 @@
-# gasket-ring-yolo-dataset
-gasket-ring-yolo-dataset
+# 墊片與圓環物件計數資料集（Gasket & Ring Object Counting Dataset - YOLO 格式）
+
+![總樣本數](https://img.shields.io/badge/總樣本數-1%2C000-blue)
+![切分比例](https://img.shields.io/badge/Train%20%2F%20Val-800%20%2F%20200-brightgreen)
+![物件類別](https://img.shields.io/badge/物件類別-3-green)
+![標註狀態](https://img.shields.io/badge/標註狀態-待補齊（目前僅含影像）-orange)
+
+本資料集為「墊片與圓環物件計數資料集」之 YOLO 訓練格式版本，採分層抽樣切分為訓練集（train）與驗證集（val），涵蓋分離（separated）與重疊遮擋（overlap）兩種場景條件，包含三種工業零件類別：black_gasket（黑色墊片）、black_ring（黑色圓環）與 white_ring（白色圓環）。
+
+> 版本說明（v0.1）：目前壓縮檔僅包含切分好的影像與設定檔（labels/ 資料夾目前為空），標註檔將於後續版本補齊。
+
+## 下載方式
+
+1. 前往本倉庫右側的 Releases 頁面。
+2. 下載最新版本的資料集壓縮檔 `yolo_dataset_v0.1.zip`（請勿下載系統自動產生的 Source code 壓縮檔，內無影像資料）。
+3. 解壓縮後即可取得完整 `yolo_dataset/` 目錄。
+
+## 目錄結構
+
+- `yolo_dataset/images/train/`：800 張訓練影像
+- `yolo_dataset/images/val/`：200 張驗證影像
+- `yolo_dataset/labels/train/`：訓練集標註檔（待補齊，需與影像同名之 `.txt`）
+- `yolo_dataset/labels/val/`：驗證集標註檔（待補齊，需與影像同名之 `.txt`）
+- `yolo_dataset/data.yaml`：YOLO 資料集設定檔
+
+## 檔名命名規則
+
+所有影像皆依「群組 × 場景 × 數量級距」進行 80% / 20% 分層抽樣切分，檔名格式為：
+
+`<群組名稱>-<場景條件>-<數量級距>-<流水號>.jpg`
+
+範例：`black_gasket__black_ring-overlap-count_02-001.jpg`
+
+- 群組名稱（`black_gasket__black_ring`）：影像中包含的零件組合（單類直接命名；雙類以 `__` 連接；`full_set` 代表同時包含全部三類）。
+- 場景條件（`overlap`）：`separated`（物件無互相遮擋）或 `overlap`（物件堆疊或局部遮擋）。
+- 數量級距（`count_02`）：該影像中的目標物件總數（`count_01` ～ `count_15`）。
+- 流水號（`001`）：該分組內的樣本編號。
+
+## 類別與 data.yaml 設定
+
+- `0`: `black_gasket`（黑色墊片）
+- `1`: `black_ring`（黑色圓環）
+- `2`: `white_ring`（白色圓環）
+
+`data.yaml` 內容如下：
+
+```yaml
+path: .
+train: images/train
+val: images/val
+
+nc: 3
+names:
+  0: black_gasket
+  1: black_ring
+  2: white_ring
+```
