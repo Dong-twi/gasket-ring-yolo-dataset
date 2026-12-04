@@ -41,6 +41,10 @@
 - `0`: `black_gasket`（黑色墊片）
 - `1`: `black_ring`（黑色圓環）
 - `2`: `white_ring`（白色圓環）
+<img width="3840" height="2880" alt="02" src="https://github.com/user-attachments/assets/b7ac1afc-8923-4604-a86c-0a6c6cc99931" />
+<img width="3264" height="2448" alt="01" src="https://github.com/user-attachments/assets/3975b578-820e-4813-8450-ffe13d59f8cf" />
+<img width="3264" height="2448" alt="01" src="https://github.com/user-attachments/assets/06ab7959-3ffa-4493-b473-b023606cd51f" />
+
 
 `data.yaml` 內容如下：
 
@@ -55,3 +59,8 @@ names:
   1: black_ring
   2: white_ring
 ```
+
+# 其餘圖片展示:
+<img width="3840" height="2880" alt="01" src="https://github.com/user-attachments/assets/26c94763-6f81-43a8-926d-b35b73b14ad9" />
+<img width="3840" height="2880" alt="07" src="https://github.com/user-attachments/assets/0189bef9-03c0-4476-81e0-3e7ef6d78d2f" />
+
