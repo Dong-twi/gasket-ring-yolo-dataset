@@ -64,3 +64,11 @@ names:
 <img width="3840" height="2880" alt="01" src="https://github.com/user-attachments/assets/26c94763-6f81-43a8-926d-b35b73b14ad9" />
 <img width="3840" height="2880" alt="07" src="https://github.com/user-attachments/assets/0189bef9-03c0-4476-81e0-3e7ef6d78d2f" />
 
+## 📜 授權聲明 (License)
+
+**僅限學術與非商業研究使用 (Academic & Non-Commercial Research Use Only)**
+
+* 本資料集之影像與相關檔案**僅供學術研究、教學及非商業用途使用**。
+* 未經作者明確書面授權，嚴禁將本資料集之任何部分用於商業用途、營利產品開發或公開再散佈。
+* 若在您的學術論文或研究報告中使用了本資料集，請註明出處並引用本儲存庫。
+
